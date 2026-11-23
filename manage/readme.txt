@@ -3,7 +3,7 @@ Contributors: elemntor
 Tags: elementor, monitoring, performance, updates, bulk
 Requires at least: 6.6
 Tested up to: 6.9
-Stable tag: 1.0.12
+Stable tag: 1.0.13
 Requires PHP: 7.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -108,6 +108,10 @@ Premium features such as bulk updates, automatic scans, and database optimizatio
 2. Manage - Bulk Update Panel
 
 == Changelog ==
+
+= 1.0.13 =
+* New: Added the ability to find and restore trashed posts from a broken URL.
+* Tweak: Improved Manage system user handling on connected sites.
 
 = 1.0.12 =
 * Tweak: Prevented plugins from being deactivated after a rollback.
