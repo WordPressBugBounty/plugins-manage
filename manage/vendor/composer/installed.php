@@ -3,7 +3,7 @@
         'name' => 'elementor/manage',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'a3c443b46bef9c5a315bdd4fa556c42c730ad97d',
+        'reference' => '93b8b96de35f1fb8bde7b9da76eef030cb2fe07a',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'elementor/manage' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'a3c443b46bef9c5a315bdd4fa556c42c730ad97d',
+            'reference' => '93b8b96de35f1fb8bde7b9da76eef030cb2fe07a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
